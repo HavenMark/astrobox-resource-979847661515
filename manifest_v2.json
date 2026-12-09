@@ -1,0 +1,35 @@
+{
+  "item": {
+    "id": "979847661515",
+    "restype": "watchface",
+    "name": "LUMEN 霜光",
+    "description": "纵纹折光玻璃质感搭配 60 刻度连续动态光波秒针，于深海微光间呈现纯粹而克制的数字读时体验。",
+    "preview": [
+      "media/lumen_watch6_detail1_wave.webp",
+      "media/lumen_watch6_detail2_glass.webp",
+      "media/lumen_watch6_detail3_typography.webp"
+    ],
+    "icon": "media/lumen_watch6_icon_1x1.webp",
+    "cover": "media/lumen_watch6_main_3x2.webp",
+    "author": [
+      {
+        "name": "HavenMark",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmrw6": {
+      "version": "1.0.0",
+      "file_name": "downloads/Lumen resource watch6.bin",
+      "versionCode": 65536
+    },
+    "xmrw5": {
+      "version": "1.0.0",
+      "file_name": "downloads/Lumen resource watch6.bin",
+      "versionCode": 65536
+    }
+  },
+  "ext": {}
+}
