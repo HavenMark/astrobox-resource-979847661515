@@ -5,12 +5,13 @@
     "name": "LUMEN 霜光",
     "description": "纵纹折光玻璃质感搭配 60 刻度连续动态光波秒针，于深海微光间呈现纯粹而克制的数字读时体验。",
     "preview": [
-      "media/lumen_watch6_detail1_wave.webp",
-      "media/lumen_watch6_detail2_glass.webp",
-      "media/lumen_watch6_detail3_typography.webp"
+      "media/03_详情_纵纹霜光.webp",
+      "media/04_详情_极简读数.webp",
+      "media/02_详情_光波秒针.webp",
+      "media/05_动态刻度指针.webp"
     ],
     "icon": "media/lumen_watch6_icon_1x1.webp",
-    "cover": "media/lumen_watch6_main_3x2.webp",
+    "cover": "media/01_主图_封面.webp",
     "author": [
       {
         "name": "HavenMark",
