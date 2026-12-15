@@ -8,7 +8,8 @@
       "media/03_详情_纵纹霜光.webp",
       "media/04_详情_极简读数.webp",
       "media/02_详情_光波秒针.webp",
-      "media/05_动态刻度指针.webp"
+      "media/05_动态刻度指针.webp",
+      "media/06_详情_多机型适配.webp"
     ],
     "icon": "media/lumen_watch6_icon_1x1.webp",
     "cover": "media/01_主图_封面.webp",
@@ -29,6 +30,16 @@
     "xmrw5": {
       "version": "1.0.0",
       "file_name": "downloads/Lumen resource watch6.bin",
+      "versionCode": 65536
+    },
+    "xmb9p": {
+      "version": "1.0.0",
+      "file_name": "downloads/LUMEN-Band9Pro.face",
+      "versionCode": 65536
+    },
+    "xmb10p": {
+      "version": "1.0.0",
+      "file_name": "downloads/LUMEN-Band10Pro.face",
       "versionCode": 65536
     }
   },
